@@ -93,7 +93,7 @@ export default function HeroScroll() {
                 y: activeIndex === i ? 0 : activeIndex > i ? -40 : 40,
                 scale: activeIndex === i ? 1 : 0.97,
               }}
-              transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] }}
+              transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] as const }}
             >
               <motion.span
                 className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase mb-6 bg-indigo-500/20 text-indigo-300 border border-indigo-500/30"

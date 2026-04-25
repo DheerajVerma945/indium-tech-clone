@@ -10,8 +10,8 @@ export function useScrollProgress(ref: React.RefObject<HTMLElement | null>) {
       const windowHeight = window.innerHeight;
       const scrolled = -top;
       const total = height - windowHeight;
-      const prog = Math.min(Math.max(scrolled / total, 0), 1);
-      setProgress(prog);
+      const progress = Math.min(Math.max(scrolled / total, 0), 1);
+      setProgress(progress);
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
